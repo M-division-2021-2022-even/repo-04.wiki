@@ -23,9 +23,8 @@
 
 ## ACTIVITY 2 
  
-#  MORPHOLOGICAL CHART 
-|                           MORPHOLOGICAL CHART                    |
-|------------------------------------------------------------------|
+#  MORPHOLOGICAL CHART
+
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
 
