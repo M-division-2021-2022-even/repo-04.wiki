@@ -27,8 +27,9 @@
 
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
-| 1. | Insert a token |Token 
-![image](https://user-images.githubusercontent.com/105209546/169704227-c8131318-aa2d-4832-8ec4-d28bc1ad7d5f.png)|Smartcard |Token +secret code | Smartcard +secret code |
+| 1. | Insert a token |Token
+![image](https://user-images.githubusercontent.com/104963738/169704432-16c308c1-c16a-4aed-9aa3-a587f146c30f.png)
+ |Smartcard |Token +secret code | Smartcard +secret code |
 | 2. | Accept a token | Light sensor | Electromagnetic sensor | RFID card sensor|
 | 3. |Separation of token | tray + locker |coin funnel | randomly |
 | 4.       |Storage of rewards | stack | row | conveyer belt |
