@@ -20,3 +20,8 @@
 
 ![image](https://user-images.githubusercontent.com/105209546/169680124-dc1592cd-6d0c-486f-9c98-e04005d4545b.png)
 
+
+## ACTIVITY 2 
+ 
+#  MORPHOLOGICAL CHART 
+
