@@ -27,8 +27,7 @@
 
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
-| 1. | Insert a token |Token![image](https://user-images.githubusercontent.com/104963738/169704432-16c308c1-c16a-4aed-9aa3-a587f146c30f.png)|Smartcard 
-[image](https://user-images.githubusercontent.com/104963738/169704632-75a6dee1-b439-4632-b68b-a65da1b953a1.png)|Token +secret code[image](https://user-images.githubusercontent.com/104963738/169704728-aa32d8c0-f0e3-4b1c-82dd-b277c043f41f.png)| Smartcard +secret code |
+| 1. | Insert a token |Token![image](https://user-images.githubusercontent.com/104963738/169704432-16c308c1-c16a-4aed-9aa3-a587f146c30f.png)|Smartcard[image](https://user-images.githubusercontent.com/104963738/169704632-75a6dee1-b439-4632-b68b-a65da1b953a1.png)|Token +secret code[image](https://user-images.githubusercontent.com/104963738/169704728-aa32d8c0-f0e3-4b1c-82dd-b277c043f41f.png)| Smartcard +secret code |
 | 2.    | Accept a token | Light sensor| Electromagnetic sensor| RFID card sensor|
 | 3.    |Separation of token | tray + locker |coin funnel| pipe |
 | 4.    | Storage of token | row |column | randomly |
