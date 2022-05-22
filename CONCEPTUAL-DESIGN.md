@@ -27,11 +27,9 @@
 
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
-| 1.       | Insert a token \ card |Token https://images.app.goo.gl/9gEdHko4Jj8X9knt7 |Smartcard |Token +secret code | Smartcard +secret code |
-| 2.       | Accept a token | Light sensor | Electromagnetic sensor | RFID card sensor|
-| 3.       |Separation of token | tray + locker |coin funnel | pipe|
-| 4.       | Storage of token | row | column | randomly |
-| 5.       |Storage of rewards | stack | row | conveyer belt |
-| 6.       |Reward dispenser | Servo motor | DC motor | Stepper motor | 
-| 8.       |Reward dispensing mechanism | basic gear mechanism | twisting spiral mechanism | conveyer belt mechanism |
-| 9.       | Buzzer | LCD screen | LED lights | Speaker |
+| 1. | Insert a token |Token 
+![image](https://user-images.githubusercontent.com/105209546/169704227-c8131318-aa2d-4832-8ec4-d28bc1ad7d5f.png)|Smartcard |Token +secret code | Smartcard +secret code |
+| 2. | Accept a token | Light sensor | Electromagnetic sensor | RFID card sensor|
+| 3. |Separation of token | tray + locker |coin funnel | randomly |
+| 4.       |Storage of rewards | stack | row | conveyer belt |
+| 5>       |Reward dispenser | Servo motor | DC motor | Stepper motor | 
