@@ -13,3 +13,7 @@
 |       |                                   |Drop the reward in the drop box|
 |       |                                   |Alert the user that the reward has been rewarded |
 |       |                                   |Machine should beep if the reward has not been collected |
+
+## ACTIVITY 2 
+   
+# FUNCTION TREE 
