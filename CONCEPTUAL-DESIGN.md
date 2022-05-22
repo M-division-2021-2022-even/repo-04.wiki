@@ -27,4 +27,4 @@
 
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
-
+| 1.       | Insert a token \ card |Token |Smartcard |Token +secret code | Smartcard +secret code |
