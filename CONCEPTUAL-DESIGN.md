@@ -28,9 +28,11 @@
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
 | 1. | Insert a token |Token![image](https://user-images.githubusercontent.com/104963738/169704432-16c308c1-c16a-4aed-9aa3-a587f146c30f.png)|Smartcard 
-[image](https://user-images.githubusercontent.com/104963738/169704632-75a6dee1-b439-4632-b68b-a65da1b953a1.png)|Token +secret code
-![image](https://user-images.githubusercontent.com/104963738/169704728-aa32d8c0-f0e3-4b1c-82dd-b277c043f41f.png)| Smartcard +secret code |
-| 2. | Accept a token | Light sensor[Uploading image.png…]()| Electromagnetic sensor[image](https://user-images.githubusercontent.com/104963738/169704774-13ce1c4f-26ee-4199-98a2-04f07b0d4a0d.png)| RFID card sensor[image](https://user-images.githubusercontent.com/104963738/169704797-1841f886-9ddd-4719-9229-8c7c5281de78.png)|
-| 3. |Separation of token | tray + locker |coin funnel[Uploading image.png…]()| randomly |
-| 4.       |Storage of rewards | stack | row | conveyer belt |
-| 5>       |Reward dispenser | Servo motor | DC motor | Stepper motor | 
+[image](https://user-images.githubusercontent.com/104963738/169704632-75a6dee1-b439-4632-b68b-a65da1b953a1.png)|Token +secret code[image](https://user-images.githubusercontent.com/104963738/169704728-aa32d8c0-f0e3-4b1c-82dd-b277c043f41f.png)| Smartcard +secret code |
+| 2.    | Accept a token | Light sensor| Electromagnetic sensor| RFID card sensor|
+| 3.    |Separation of token | tray + locker |coin funnel| pipe |
+| 4.    | Storage of token | row |column | randomly |
+| 5.    |Storage of rewards | stack | row | conveyer belt |
+| 6.    |Reward dispenser | Servo motor | DC motor | Stepper motor | 
+| 7.    |Reward dispensing mechanism | Basic gear mechanism | twisting spiral mechanism | Conveyer belt mechanism |
+| 8.    | Process completion indicator | Buzzer | LCD screen | LED lights | speaker |
