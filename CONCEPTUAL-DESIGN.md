@@ -29,6 +29,9 @@
 |----------|---------------|---------|---------|---------|---------|              
 | 1.       | Insert a token \ card |Token https://images.app.goo.gl/9gEdHko4Jj8X9knt7 |Smartcard |Token +secret code | Smartcard +secret code |
 | 2.       | Accept a token | Light sensor | Electromagnetic sensor | RFID card sensor|
-| 3.       |Separation of token | tray + locker |coin funnel | randomly |
-| 4.       |Storage of rewards | stack | row | conveyer belt |
-| 5>       |Reward dispenser | Servo motor | DC motor | Stepper motor | 
+| 3.       |Separation of token | tray + locker |coin funnel | pipe|
+| 4.       | Storage of token | row | column | randomly |
+| 5.       |Storage of rewards | stack | row | conveyer belt |
+| 6.       |Reward dispenser | Servo motor | DC motor | Stepper motor | 
+| 8.       |Reward dispensing mechanism | basic gear mechanism | twisting spiral mechanism | conveyer belt mechanism |
+| 9.       | Buzzer | LCD screen | LED lights | Speaker |
