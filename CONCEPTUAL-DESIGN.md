@@ -9,12 +9,12 @@
  |      |                                  |Store the token     |
 |       |                                   |Separation of token|
 |        |                                  |Process the input|
-|2.     |Press the play button             |Check if there are items available to be dispensed|
-|       |                                  |Alert the user if there are no available items to be dispensed |
-| 3.    | Collect the reward                | Start dispensing process      |
-|       |                                   |Drop the reward in the drop box|
-|       |                                   |Alert the user that the reward has been rewarded |
-|       |                                   |Machine should beep if the reward has not been collected |
+|2.     |Press the play button             |Check availibility|
+|       |                                  |Alert the user| 
+| 3.    | Collect the reward                | Store the reward |     
+|       |                                   |Dispensing reward |
+|       |                                   |Alert the user|
+
 
 ## ACTIVITY 2 
    
