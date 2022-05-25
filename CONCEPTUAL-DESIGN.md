@@ -4,9 +4,11 @@
 
 |SL. NO |FUCTIONS FROM USER'S  PERSPECTIVE | FUCTIONS FROM DESIGER'S PERSPECTIVE |
 |-------|----------------------------------|-------------------------------------|
-|1.     |Insert a token                    |provide provision to accept the token |
-|       |                                  |to verify if the token is legit |
- |      |                                  |Show error if invalid input     |
+|1.     |Insert a token                    |Accept the token| |
+|       |                                  |Token verification | |
+ |      |                                  |Store the token     |
+|       |                                   |Separation of token|
+|        |                                  |Process the input|
 |2.     |Press the play button             |Check if there are items available to be dispensed|
 |       |                                  |Alert the user if there are no available items to be dispensed |
 | 3.    | Collect the reward                | Start dispensing process      |
