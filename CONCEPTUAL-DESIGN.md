@@ -20,7 +20,7 @@
    
 # FUNCTION TREE 
 
-![Screenshot 2022-05-29 002538](https://user-images.githubusercontent.com/105209546/170839205-0946a5d6-e653-4719-b680-31ba93a9068d.png)
+![Screenshot 2022-05-29 002813](https://user-images.githubusercontent.com/105209546/170839306-37b13939-b98a-441b-8454-f580a9664ead.png)
 
 
 ## ACTIVITY 2 
