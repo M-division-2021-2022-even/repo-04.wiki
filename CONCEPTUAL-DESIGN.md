@@ -29,11 +29,13 @@
 
 |SERIAL NO.| SUB-FUNCTIONS | MEANS 1 | MEANS 2 | MEANS 3 | MEANS 4 | 
 |----------|---------------|---------|---------|---------|---------|              
-| 1.    | Insert a token |Token| Smart card| token+ secret code| smart card + secret code|
-| 2.    | Accept a token | Light sensor| Electromagnetic sensor| RFID card sensor|
-| 3.    |Separation of token | tray + locker |coin funnel| pipe |
-| 4.    | Storage of token | row |column | randomly |
-| 5.    |Storage of rewards | stack | row | conveyer belt |
-| 6.    |Reward dispenser | Servo motor | DC motor | Stepper motor | 
-| 7.    |Reward dispensing mechanism | Basic gear mechanism | twisting spiral mechanism | Conveyer belt mechanism |
-| 8.    | Process completion indicator | Buzzer | LCD screen | LED lights | speaker |
+| 1.    | Insert a token /card |Token| Smart card| token+ secret code| smart card + secret code|
+| 2.    | Accept a token    |slots    | Token acceptor |
+| 3.    |token verification | Barcode  |QR code | Rfid smart card reader |Radius |
+| 4.    | Separation of token | Tray +token |coin funnel | 
+| 5.    |Storage of token  | Columns  | row | Randomly |
+| 6.    |Check availibility  | Sensors  | Weighing machine | Logic  | 
+| 7.    |Storage of rewards | Stack  | Row| Conveyer belt  | Spring |
+| 8.    | Reward dispenser  | Servo motor | DC motor  | Stepper motor |
+|9.     |Dispensing mechanism | Basic gear mechanism |Spiral mechanism | Conveyer belt mechanism |Sliding mechanism |
+|10.    |Process completion indicator |Buzzer | LCD screen | LED lights |Speaker |
