@@ -10,5 +10,5 @@
 |4.     | OLED display        |polymer  |Has resolution of 128*64 pixels 0.96 inch OLED display| 1    | | 400 rupees| 
 |5. |RFID card reader |Silicon | To identify and track compatible RFID tags|----|1|260 rupees|
 |6.|Buzzer|piezoelectric ceramic |Audio signaling device|1|--- |99 rupees| 
-|7.|LED lights| Gallium arsenide |------|1|---|99 rupees|
+|7.|LED lights| Gallium arsenide | 1 |----------|---|99 rupees|
 |8.|Magnetic reed switch | Ferrous reeds |                                            |1                 |                             |
