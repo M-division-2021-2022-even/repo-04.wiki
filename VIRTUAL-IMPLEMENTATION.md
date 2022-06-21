@@ -6,7 +6,7 @@
 |------|----------|------------------------------------------|--------------------------|-----------------|-----------------------------|----------|
 |1.     | DC Gear motor| cast iron/steel                     |-----------------         |1                 |gear is attached to DC motor| 145 rupees|
 |2.     | Arduino        | Micro controller                    | mega 2560               | 1                |----------------------------|1500 rupees|
-|3.     |Micro SD card adaptor| Silicon                       |                         |1                 |   micro SD card is inserted here    |149 rupees|
-|4.     | OLED display        |polymer                        |Has resolution of 128*64 pixels 0.96 inch OLED display| 1    | --| 400 rupees| 
-|5. |RFID card reader |Silicon | ----|1|To identify and track compatible RFID tags|218 rupees|
-|6.|Buzzer|piezoelectric ceramic |-----|1|Audio signaling device |99 rupees| 
+|3.     |Micro SD card adaptor| Silicon |                         |1                 |   micro SD card is inserted here    |149 rupees|
+|4.     | OLED display        |polymer  |Has resolution of 128*64 pixels 0.96 inch OLED display| 1    | | 400 rupees| 
+|5. |RFID card reader |Silicon | To identify and track compatible RFID tags|----||1||218 rupees|
+|6.|Buzzer|piezoelectric ceramic |Audio signaling device|1|--- |99 rupees| 
