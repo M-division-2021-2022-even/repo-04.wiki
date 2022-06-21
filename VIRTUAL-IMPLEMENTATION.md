@@ -11,7 +11,7 @@
 |3.     |Micro SD card adaptor| Silicon |                         |1                 |   micro SD card is inserted here    |149 rupees|
 |4.     | OLED display        |polymer  |Has resolution of 128*64 pixels 0.96 inch OLED display| 1    | | 400 rupees| 
 |5. |RFID card reader |Silicon | To identify and track compatible RFID tags|----|1|----|260 rupees|
-|6.|Buzzer|piezoelectric ceramic |Audio signaling device|---|1|--- |99 rupees| 
-|7.|LED lights| Gallium arsenide |---| 1 |----------|99 rupees|
+|6.|Buzzer|piezoelectric ceramic |Audio signaling device|1|--- |99 rupees| 
+|7.|LED lights| Gallium arsenide | 1 |----------|99 rupees|
 |8.|Magnetic reed switch | Ferrous reeds | To control the flow of electricity in a circuit|1|---  |80 rupees|
-|9.|Limit switch  |     |to detect presence or absence of an object|---|1|---|180 rupees|                          |
+|9.|Limit switch  |     |to detect presence or absence of an object|1|---|180 rupees|                          |
