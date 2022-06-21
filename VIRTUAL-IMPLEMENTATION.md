@@ -14,4 +14,7 @@
 |6.|Buzzer|piezoelectric ceramic |Audio signaling device|1|--- |99 rupees| 
 |7.|LED lights| Gallium arsenide |----| 1 |----------|99 rupees|
 |8.|Magnetic reed switch | Ferrous reeds | To control the flow of electricity in a circuit|1|---  |80 rupees|
-|9.|Limit switch  |     |to detect presence or absence of an object|1|---|180 rupees|                          |
+|9.|Limit switch  |     |to detect presence or absence of an object|1|---|180 rupees| 
+|10.|DC motor driver| soft iron core | power module|1|---|220 rupees|
+|11.|Battery|nickel/lithium|--|1|--|----|
+|12.|micro card| silicon| To store data|1|---|150 rupees|
