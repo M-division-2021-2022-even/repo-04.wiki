@@ -1,6 +1,6 @@
  ### 3D MODELING 
  
-SUB-SYSTEM 1:CARD VERIFICATION  UNIT
+### SUB-SYSTEM 1:CARD VERIFICATION  UNIT
  
 ## CIRCUIT SCHEMATIC 
 ![subsystem 1](https://user-images.githubusercontent.com/105209546/175802216-b8ffd220-1ec1-4a0b-b848-2fa581b5bbb4.png)
@@ -20,4 +20,8 @@ SUB-SYSTEM 1:CARD VERIFICATION  UNIT
 |8.|Resistor 330 ohm | 1|   2 |
 |9.|USB cable AB | 1|  40   |
 |11.|Male  Female jumper wires pack| 5| 103    |
-|12.|Bread board |   1| 80|
+|12.|Bread board |   1| 80|  
+|13.| Foam board  |   |    |
+
+ ### SUBSYSTEM 3:CHOCOLATE DISPENSING UNIT 
+ ## CIRCUIT SCHEMATIC 
